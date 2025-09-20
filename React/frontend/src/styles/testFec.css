@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.testpage {
+  background-color: #f1eeee;
+  width: 100%;
+  height: 89vh; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  }
+  
+  /* TestFec.css */
+.test-fec-page {
+    font-family: Arial, sans-serif;
+    margin: 20px auto;
+    max-width: 800px;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .test-fec-page h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #030c41;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .test-fec-page p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .test-fec-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-group label {
+    font-weight: bold;
+    color: #616161;
+    margin-bottom: 5px;
+  }
+
+  /* Style pour l'input de type fichier */
+.form-group input[type="file"] {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+}
+
+/* Effet au survol de l'input */
+.form-group input[type="file"]:hover {
+  border-color: #888;
+}
+  
+  .form-group select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    transition: border-color 0.2s ease-in-out;
+    color: #555;
+    width: 100%;
+    display: block;
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus {
+    border-color: #007bff;
+    outline: none;
+  }
+  
+  .testpage button {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    background: linear-gradient(115deg, #56d8e4, #00030a);
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  
+  .testpage button:hover {
+    background: linear-gradient(115deg, #00030a, #56d8e4);
+  }
+  
+  .result-card {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .result-card-success {
+    background-color: #e6ffed;
+    border: 1px solid #28a745;
+    color: #155724;
+  }
+  
+  .result-card-error {
+    background-color: #ffe6e6;
+    border: 1px solid #dc3545;
+    color: #721c24;
+  }
+  
+  .result-card ul {
+    margin-top: 10px;
+    padding-left: 20px;
+  }
+  
+  .result-card ul li {
+    margin-bottom: 5px;
+  }

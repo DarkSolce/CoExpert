@@ -1,0 +1,92 @@
+.container-bilan-parametres {
+    background-color: #fff;
+    width: 100%;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+  }
+
+.container-bilan-parametres h2 {
+    top: 100px; /* Distance depuis le haut */
+    left: 132px;
+    position: absolute;
+    color: rgb(9, 62, 75);
+  }  
+ 
+  .btn-add {
+    display: block;
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    top: 140px; /* Distance depuis le haut */
+    left: 136px;
+    position: absolute;
+  }
+  
+  .btn-add:hover {
+    background-color: #218838;
+  }
+  
+  /* Message d'erreur */
+  .error {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  /* Tableau des données */
+  .tableau-style {
+    width: 80%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    top: 180px; /* Distance depuis le haut */
+
+  }
+  
+  .tableau-style th,
+  .tableau-style td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  .tableau-style th {
+    background-color: #f4f4f4;
+    color: rgb(9, 62, 75);
+  }
+  
+  .tableau-style td input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .tableau-style td button {
+    margin-right: 5px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .tableau-style td button:first-child {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  .tableau-style td button:last-child {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  .tableau-style td button:hover {
+    opacity: 0.9;
+  }  

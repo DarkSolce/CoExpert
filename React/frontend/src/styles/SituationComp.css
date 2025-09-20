@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+.situation-comptable-page{
+  background-color: #fff;  
+}  
+.situation-comptable-nav{
+    background-color: #4ca4db;
+    color: #fff;
+     /* Taille, style et couleur de la bordure */
+    box-shadow: 0px 4px 6px rgba(0, 0, 2, 0.288);
+}
+.btn {
+    color: #fff;
+    background-color: #4ca4db;
+    list-style: none;
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    border: #4ca4db;
+    cursor: pointer;
+    
+  }
+.btn:hover {
+    color: #064264;
+    cursor: pointer;
+    background-color: #4ca4db;
+   
+} 
+
+
+
+/* Section des filtres */
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.import-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+.btn-form {
+  padding: 10px 15px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.btn-form:hover {
+  background-color: #0056b3;
+}
+
+/* Section des tableaux */
+.table-section-bilan {
+  margin-top: 20px;
+  top: 10px;
+  position: absolute;
+}
+
+
+/* Conteneur pour les tableaux d'actifs et passifs */
+.bilan-tables {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #fff;
+  box-shadow: #333 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Colonne individuelle (Actifs ou Passifs) */
+.bilan-columns {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px; /* Espace entre les colonnes */
+
+}
+
+.bilan-column {
+  flex: 1;
+  min-width: 45%; /* Largeur minimale pour chaque tableau */
+}
+
+.bilan-total-column {
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: right;
+}
+
+/* Titre des colonnes */
+.bilan-column h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+  color: #fff;
+  text-transform: uppercase;
+  background-color: #144b6d;
+}
+
+/* Sous-catégorie */
+.bilan-section {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.bilan-section h4 {
+  font-size: 1em;
+  font-weight: bold;
+  margin-bottom: 5px;
+  text-transform: capitalize;
+}
+
+/* Table des sous-catégories */
+.bilan-section table {
+  width: 100%;
+}
+
+.bilan-section table td {
+  padding: 5px 10px;
+  border: none;
+  background-color: #fff;
+}
+
+.bilan-section table td:first-child {
+  text-align: left;
+}
+
+.bilan-section table td:last-child {
+  text-align: right;
+}
+
+.bilan-section table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Totaux des sous-catégories */
+.bilan-total-section {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.totaux-ligne {
+  display: flex;
+  flex-direction: row; /* Aligne les totaux côte à côte */
+  justify-content: space-between; /* Espace entre les sections */
+  gap: 20px;
+  padding: 10px;
+  border-top: 2px solid #ddd;
+  font-weight: bold;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 2px solid #ddd;
+}
+
+.totaux-item {
+  flex: 1; /* Chaque bloc de totaux occupe une largeur égale */
+}
+
+.totaux-item p {
+  margin: 0; /* Supprime les marges des paragraphes */
+  text-align: left; /* Centre le texte dans chaque bloc */
+}
+.totaux-ligne ul {
+  padding:0;
+  margin:0;
+  list-style-type:none;
+  }
+.totaux-ligne li {
+    margin: left 30px;
+    float:left;
+    }
+.totaux-ligne ul li p {
+    display:block;  
+    text-decoration:none;
+    margin-right: 30px 100px;
+    }  
+.totaux-ligne ul li p span {
+      margin-right: 90px ;
+      }  
+.totaux-ligne span {
+  color: #007BFF;
+  font-size: 16px;
+}
+
+
+/* Structure globale */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.table-section {
+  top: 10px;
+  position: absolute;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  box-shadow: #333 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.etat-resultat-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Colonnes Produits et Charges */
+.etat-resultat-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.etat-resultat-column {
+  flex: 1;
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.etat-resultat-column h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  background-color: #073561;
+  color: #fff;
+}
+
+/* Section sous-catégorie */
+.etat-resultat-section h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #000000;
+  padding: 5px;
+}
+
+.etat-resultat-section table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+  border: none;
+}
+
+.etat-resultat-section table td {
+  padding: 8px;
+  border: none;
+}
+
+.etat-resultat-section table td:last-child {
+  text-align: right;
+}
+
+/* Résultats intermédiaires */
+.resultats-intermediaires {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.resultats-intermediaires p {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 5px 0;
+  color: #000000;
+}
+
+.category-total {
+  padding: 5px;
+
+}

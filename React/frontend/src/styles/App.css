@@ -1,0 +1,210 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+}
+
+.navbar {
+  background-color: #ffffff;
+  padding: 5px 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  writing-mode: horizontal-tb; /* Orientation du texte */
+  border-block-end: 2px solid #01f0f8cb; /* Taille, style et couleur de la bordure */
+  box-shadow: 0px 4px 6px rgba(4, 1, 48, 0.288);
+}
+nav ul li {
+  display: inline-block;
+  list-style: none;
+  margin: 5px 25px;
+  font-weight: bold;
+
+}
+nav ul li a {
+  text-decoration: none;
+  color: #072370;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+}
+nav ul li a::after {
+  content: '';
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: #56a3e2;
+  transition: 0.1s;
+}
+nav ul li a:hover::after {
+  width: 100%;
+}
+
+.login-btn{
+  text-decoration: none;
+  color: #072370;
+  margin-right: 15px;
+  font-weight: 500;
+  background-color: transparent; /* Pas de fond */
+  padding: 10px 20px; /* Espacement intérieur */
+  text-align: center; /* Alignement du texte */
+  cursor: pointer; /* Curseur interactif */
+  transition: color 0.3s, border-color 0.3s, transform 0.2s; /* Effets de transition */
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+}
+
+.signup-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  padding: 12px 30px;
+  background-image: linear-gradient(to right, #064264, #62c5f3);
+  font-size: 15px;
+  font-weight: 500;
+  background-size: 200%;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+}
+.signup-btn:hover {
+  background-position: right;
+}
+
+.logo{
+ top: 20px;
+ 
+}
+
+.main{
+  padding: 0%;
+  margin: 0%;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-image: url('../assets/background.png');
+}
+.text-content
+{
+  padding: 0%;
+  margin: 0%;
+  width: 64%;
+  height: 89vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background: linear-gradient(to right, rgba(20, 80, 148, 0.719), rgba(91, 148, 235, 0.705));
+}
+
+.text-content h1 {
+  font-size: 63px;
+  position: absolute;
+  top: 90px; /* Distance depuis le haut */
+  left: 70px;
+  font-weight: bold;
+  transition: transform 0.3s ease-in-out;
+  color: #fff;
+}
+.text-content h1:hover {
+  transform: translate(5px, 5px);
+}
+.text {
+  margin: 10px 0 40px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+  position: absolute;
+  top: 250px; /* Distance depuis le haut */
+  left: 60px;
+  padding: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+.text:hover {
+  transform: translate(5px, 5px);
+}
+.solution-select {
+  border: none;
+  color: #072370;
+  font-family: 'Montserrat', sans-serif;
+  justify-content: center;
+  position: relative;
+  padding: 0 30px 0 15px;
+  width: 100%;
+  font-weight: bold;
+}
+nav ul li a.solution-select {
+  font-weight: bold;
+}
+.solution-select option {
+  color: #072370;
+  background-color: #fff;
+  padding: 0 30px 0 15px;
+  width: 100%;
+  border: none;
+  font-weight: bold;
+}
+
+.hero-image {
+  position: absolute;
+  top: 25%;
+  left: 55%;
+  transition: transform 0.6s ease-in-out;
+  border: 2px solid rgb(241, 252, 255);
+}
+.hero-image:hover {
+  transform: translate(15px, 15px);
+}
+
+.contact-btn {
+  display: inline-block;
+  text-decoration: none;
+  color: #fff;
+  padding: 12px 20px;
+  margin-top: 20px;
+  background-image: linear-gradient(to right, #30dcf3, #033c57);
+  font-size: 15px;
+  font-weight: 500;
+  background-size: 200%;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  transition: transform 0.3s ease-in-out;
+}
+.contact-btn:hover {
+  background-position: right;
+  transform: translate(5px, 5px);
+}
+.nav-button {
+  text-decoration: none;
+  color: #064264; /* dark blue text */
+  padding: 12px 30px;
+  background-color: #ffffff; /* light blue background */
+  font-size: 15px;
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  border: 2px solid #064264; /* dark blue border */
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(98, 197, 243, 0.4);
+}
+
+.nav-button:hover {
+  background-color: #064264; /* dark blue background */
+  color: #ffffff; /* white text */
+  box-shadow: 0 6px 12px rgba(6, 66, 100, 0.6);
+  transform: translateY(-3px);
+}
+
+
+
